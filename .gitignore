@@ -1,0 +1,21 @@
+## Arquivos de compilação (Binários)
+[Bb]in/
+[Ob]j/
+
+## Configurações do Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Arquivos de Banco de Dados local (se houver)
+*.db
+*.sqlite
+
+## Arquivos do Sistema Operacional
+Thumbs.db
+.DS_Store
+
+## Pastas de pacotes do NuGet
+packages/

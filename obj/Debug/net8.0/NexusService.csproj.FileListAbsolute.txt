@@ -1,0 +1,11 @@
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\bin\Debug\net8.0\NexusService.deps.json
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\bin\Debug\net8.0\NexusService.dll
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\bin\Debug\net8.0\NexusService.pdb
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\NexusService.GeneratedMSBuildEditorConfig.editorconfig
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\NexusService.AssemblyInfoInputs.cache
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\NexusService.AssemblyInfo.cs
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\NexusService.csproj.CoreCompileInputs.cache
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\NexusService.dll
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\refint\NexusService.dll
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\NexusService.pdb
+S:\Projetos Programacao\Projetos c#\NexusService\NexusService\obj\Debug\net8.0\ref\NexusService.dll
